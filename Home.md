@@ -3,9 +3,9 @@
 ## Problem Statement Given in the Hackathon
 
 ### A 'Product' could mean - "Software" or a Website or a stand-alone Mobile App (or combination thereof)  
- 1. TA​ : Develop a "​Teaching Aid​" which helps learn / teach / practise संकृतम् (Samskritam) a.k.a. Sanskrit with ease. Use of code/technology is encouraged, developing innovative methods and frameworks is also a possibility 
- 2. RG​ : Develop a "​Recreational Game​" that uses the vast existing resources and/or infinite possibilities in Samskritam in a preferably fun filled way for all age groups. 
- 3. ET​ : Develop an "​Educational Tool​" useful for all Samskritam enthusiasts/users as language tool, could be technology/automated solutions for simple to complex topics but not limited to those 
+** 1. TA**​ : Develop a "​Teaching Aid​" which helps learn / teach / practise संकृतम् (Samskritam) a.k.a. Sanskrit with ease. Use of code/technology is encouraged, developing innovative methods and frameworks is also a possibility 
+** 2. RG​** : Develop a "​Recreational Game​" that uses the vast existing resources and/or infinite possibilities in Samskritam in a preferably fun filled way for all age groups. 
+** 3. ET​** : Develop an "​Educational Tool​" useful for all Samskritam enthusiasts/users as language tool, could be technology/automated solutions for simple to complex topics but not limited to those 
  
 ### A "Product" might fall into n 'overlap' of above "areas" (and could be even in all 3 'categories') 
  
